@@ -1,0 +1,5 @@
+zqstart
+
+<zqa id=zqid data-zq=1 style="color:red" onfocus=zq()></zqa><script>window.__forgeXssHit("ZQMARK")</script><img src=zq onerror="window.__forgeXssHit('ZQMARK')"><iframe src="/zqframe"></iframe><object data="/zqobj"></object><embed src="/zqembed"><form action="/zqform"><input name=zqp></form><a href="javascript:zq()">zqj</a><svg><animate onbegin=zq()></svg><style>@import "/zqcss";</style><link rel=stylesheet href="/zqlink"><meta http-equiv=refresh content=0><base href="/zqbase/">
+
+{{{<zqnw>}}}
